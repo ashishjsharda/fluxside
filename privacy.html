@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy — Fluxside</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800;900&display=swap" rel="stylesheet"/>
+<style>
+  :root { --bg:#0a0a0f; --bg2:#111118; --border:#ffffff12; --text:#e8e8f0; --dim:#666677; --accent:#00FFB2; --purple:#7B61FF; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'JetBrains Mono',monospace; line-height:1.7; }
+  a { color:var(--accent); }
+  nav { display:flex; align-items:center; justify-content:space-between; padding:20px 60px; border-bottom:1px solid var(--border); }
+  .nav-logo { font-family:'Syne',sans-serif; font-weight:900; font-size:20px; background:linear-gradient(135deg,var(--accent),var(--purple)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; text-decoration:none; }
+  .nav-back { font-size:12px; color:var(--dim); text-decoration:none; }
+  .nav-back:hover { color:var(--text); }
+  .content { max-width:760px; margin:0 auto; padding:60px 40px 100px; }
+  .page-label { font-size:10px; text-transform:uppercase; letter-spacing:2px; color:var(--purple); margin-bottom:12px; }
+  h1 { font-family:'Syne',sans-serif; font-size:36px; font-weight:900; margin-bottom:8px; }
+  .updated { font-size:11px; color:var(--dim); margin-bottom:48px; }
+  .highlight-box { background:linear-gradient(135deg,#00FFB208,#7B61FF08); border:1px solid #00FFB220; border-radius:14px; padding:24px 28px; margin-bottom:40px; }
+  .highlight-box p { font-size:14px; color:var(--text); line-height:1.7; }
+  .highlight-box strong { color:var(--accent); }
+  h2 { font-family:'Syne',sans-serif; font-size:18px; font-weight:800; color:var(--text); margin:40px 0 14px; padding-top:8px; border-top:1px solid var(--border); }
+  p { font-size:13px; color:var(--dim); margin-bottom:14px; line-height:1.8; }
+  p strong { color:var(--text); }
+  ul { margin:8px 0 16px 20px; }
+  ul li { font-size:13px; color:var(--dim); line-height:1.8; margin-bottom:4px; }
+  ul li strong { color:var(--text); }
+  .green { color:var(--accent); }
+  footer { border-top:1px solid var(--border); padding:30px 60px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  .footer-logo { font-family:'Syne',sans-serif; font-weight:800; font-size:15px; background:linear-gradient(135deg,var(--accent),var(--purple)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+  .footer-links { display:flex; gap:20px; }
+  .footer-links a { font-size:12px; color:var(--dim); }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Fluxside</a>
+  <a href="index.html" class="nav-back">← Back to home</a>
+</nav>
+
+<div class="content">
+  <div class="page-label">Legal</div>
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: May 2025</div>
+
+  <div class="highlight-box">
+    <p><strong>The short version:</strong> Fluxside does not collect, store, or transmit any of your personal data, code, or conversations. Your API keys are stored locally in Chrome. All AI requests go directly from your browser to your chosen AI provider. We never see anything.</p>
+  </div>
+
+  <h2>1. Who We Are</h2>
+  <p>Fluxside is a Chrome browser extension that provides an AI sidebar for software engineers. It allows users to interact with AI providers (Anthropic, OpenAI, Google, and custom endpoints) directly from their browser.</p>
+
+  <h2>2. Data We Do NOT Collect</h2>
+  <p>Fluxside does <strong>not</strong> collect, store, process, or transmit:</p>
+  <ul>
+    <li>Your API keys or credentials</li>
+    <li>Your conversations or chat history</li>
+    <li>Your code or file contents</li>
+    <li>Page content or context data extracted from websites</li>
+    <li>Personal information of any kind</li>
+    <li>Usage analytics or telemetry</li>
+    <li>Browser history or activity</li>
+    <li>IP addresses or device identifiers</li>
+  </ul>
+
+  <h2>3. Local Storage Only</h2>
+  <p>Fluxside stores the following data <strong>locally in your browser</strong> using Chrome's built-in storage API (<code>chrome.storage.local</code>):</p>
+  <ul>
+    <li><strong>API keys</strong> — encrypted at rest by Chrome, never transmitted to Fluxside servers</li>
+    <li><strong>Model preferences</strong> — which AI model you've selected per provider</li>
+    <li><strong>Theme preference</strong> — light or dark mode setting</li>
+    <li><strong>Custom provider settings</strong> — URL and model ID for custom AI endpoints</li>
+  </ul>
+  <p>This data never leaves your device unless you explicitly make an API call to an AI provider of your choosing.</p>
+
+  <h2>4. AI Provider Requests</h2>
+  <p>When you send a message in Fluxside, your request is sent <strong>directly from your browser to your chosen AI provider</strong> (Anthropic, OpenAI, Google, or your custom endpoint). Fluxside acts as no intermediary — there is no Fluxside backend, proxy, or server involved in these requests.</p>
+  <p>Your interactions with AI providers are governed by their respective privacy policies:</p>
+  <ul>
+    <li><strong>Anthropic (Claude):</strong> <a href="https://www.anthropic.com/privacy" target="_blank">anthropic.com/privacy</a></li>
+    <li><strong>OpenAI (GPT):</strong> <a href="https://openai.com/privacy" target="_blank">openai.com/privacy</a></li>
+    <li><strong>Google (Gemini):</strong> <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></li>
+  </ul>
+
+  <h2>5. Page Context Access</h2>
+  <p>Fluxside requests permission to read page content (<code>activeTab</code> and <code>scripting</code> permissions) solely to extract relevant context (e.g. GitHub PR diffs, Stack Overflow questions) when you explicitly click "Use context." This content is:</p>
+  <ul>
+    <li>Only accessed when you actively trigger it</li>
+    <li>Only sent to your chosen AI provider as part of your explicit request</li>
+    <li>Never stored or transmitted to Fluxside</li>
+  </ul>
+
+  <h2>6. No Analytics or Tracking</h2>
+  <p>Fluxside contains <strong>no analytics, tracking pixels, crash reporting, or telemetry</strong> of any kind. We have no way to see how you use the extension, how many messages you send, or which pages you visit.</p>
+
+  <h2>7. No Account Required</h2>
+  <p>Fluxside requires no account, registration, or login. There is no Fluxside user database.</p>
+
+  <h2>8. Children's Privacy</h2>
+  <p>Fluxside is designed for software engineers and is not directed at children under 13. We do not knowingly collect any information from children.</p>
+
+  <h2>9. Changes to This Policy</h2>
+  <p>If we make material changes to this privacy policy, we will update the "Last updated" date above. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this privacy policy? Reach us at <a href="support.html">our support page</a>.</p>
+</div>
+
+<footer>
+  <div class="footer-logo">Fluxside</div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
+</footer>
+</body>
+</html>

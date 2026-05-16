@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Support — Fluxside</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@700;800;900&display=swap" rel="stylesheet"/>
+<style>
+  :root { --bg:#0a0a0f; --bg2:#111118; --bg3:#1a1a24; --border:#ffffff12; --text:#e8e8f0; --dim:#666677; --accent:#00FFB2; --purple:#7B61FF; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'JetBrains Mono',monospace; line-height:1.7; }
+  a { color:var(--accent); }
+  nav { display:flex; align-items:center; justify-content:space-between; padding:20px 60px; border-bottom:1px solid var(--border); }
+  .nav-logo { font-family:'Syne',sans-serif; font-weight:900; font-size:20px; background:linear-gradient(135deg,var(--accent),var(--purple)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; text-decoration:none; }
+  .nav-back { font-size:12px; color:var(--dim); text-decoration:none; }
+  .nav-back:hover { color:var(--text); }
+  .content { max-width:800px; margin:0 auto; padding:60px 40px 100px; }
+  .page-label { font-size:10px; text-transform:uppercase; letter-spacing:2px; color:var(--purple); margin-bottom:12px; }
+  h1 { font-family:'Syne',sans-serif; font-size:36px; font-weight:900; margin-bottom:8px; }
+  .sub { font-size:14px; color:var(--dim); margin-bottom:50px; }
+
+  /* Contact card */
+  .contact-card { background:linear-gradient(135deg,#00FFB208,#7B61FF08); border:1px solid #00FFB220; border-radius:16px; padding:32px; margin-bottom:50px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px; }
+  .contact-left h3 { font-family:'Syne',sans-serif; font-size:18px; font-weight:800; margin-bottom:6px; }
+  .contact-left p { font-size:13px; color:var(--dim); }
+  .contact-btn { background:var(--accent); color:#000; padding:12px 24px; border-radius:8px; font-family:'Syne',sans-serif; font-weight:800; font-size:13px; text-decoration:none; white-space:nowrap; }
+  .contact-btn:hover { opacity:0.85; }
+
+  /* FAQ */
+  h2 { font-family:'Syne',sans-serif; font-size:22px; font-weight:800; margin:48px 0 20px; color:var(--text); }
+  .faq { display:flex; flex-direction:column; gap:2px; }
+  .faq-item { background:var(--bg2); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .faq-q { padding:18px 22px; font-size:13px; font-weight:600; color:var(--text); cursor:pointer; display:flex; justify-content:space-between; align-items:center; }
+  .faq-q:hover { background:var(--bg3); }
+  .faq-a { padding:0 22px 18px; font-size:12px; color:var(--dim); line-height:1.8; }
+  .faq-a code { background:var(--bg3); padding:1px 6px; border-radius:3px; font-size:11px; color:var(--accent); }
+  .faq-a a { color:var(--accent); }
+
+  /* Common issues */
+  .issues-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:14px; }
+  .issue-card { background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:20px; }
+  .issue-title { font-size:13px; font-weight:600; color:var(--text); margin-bottom:8px; display:flex; align-items:center; gap:8px; }
+  .issue-fix { font-size:11px; color:var(--dim); line-height:1.7; }
+  .issue-fix code { background:var(--bg3); padding:1px 5px; border-radius:3px; color:var(--accent); font-size:10px; }
+
+  footer { border-top:1px solid var(--border); padding:30px 60px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  .footer-logo { font-family:'Syne',sans-serif; font-weight:800; font-size:15px; background:linear-gradient(135deg,var(--accent),var(--purple)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+  .footer-links { display:flex; gap:20px; }
+  .footer-links a { font-size:12px; color:var(--dim); }
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html" class="nav-logo">Fluxside</a>
+  <a href="index.html" class="nav-back">← Back to home</a>
+</nav>
+
+<div class="content">
+  <div class="page-label">Help Center</div>
+  <h1>Support</h1>
+  <p class="sub">Having an issue or have a question? We've got you covered.</p>
+
+  <!-- Contact -->
+  <div class="contact-card">
+    <div class="contact-left">
+      <h3>Can't find what you need?</h3>
+      <p>Open a GitHub issue and we'll get back to you within 24 hours.</p>
+    </div>
+    <a href="https://github.com" class="contact-btn">Open an Issue on GitHub</a>
+  </div>
+
+  <!-- Common issues -->
+  <h2>🔧 Common Issues</h2>
+  <div class="issues-grid">
+    <div class="issue-card">
+      <div class="issue-title">⚠️ CORS error with Claude</div>
+      <div class="issue-fix">Make sure your Anthropic API key is valid. Claude requires the <code>anthropic-dangerous-direct-browser-access</code> header for browser requests — this is handled automatically by Fluxside v1.0+.</div>
+    </div>
+    <div class="issue-card">
+      <div class="issue-title">⚠️ Gemini rate limit error</div>
+      <div class="issue-fix">Free tier Gemini keys have per-minute limits. Wait ~60 seconds and retry. Or switch to <code>gemini-2.0-flash-lite</code> in ⚙ → Models for a different quota pool.</div>
+    </div>
+    <div class="issue-card">
+      <div class="issue-title">⚠️ Sidebar not opening</div>
+      <div class="issue-fix">Try pressing <code>Cmd+Shift+F</code> (Mac) or <code>Ctrl+Shift+F</code> (Windows). Or click the Fluxside icon in your Chrome toolbar. Make sure the extension is enabled in <code>chrome://extensions</code>.</div>
+    </div>
+    <div class="issue-card">
+      <div class="issue-title">⚠️ Page context not detected</div>
+      <div class="issue-fix">Context detection doesn't work on <code>chrome://</code> pages, PDFs, or the new tab page. Navigate to a GitHub PR, Stack Overflow question, or Jira ticket and try again.</div>
+    </div>
+    <div class="issue-card">
+      <div class="issue-title">⚠️ GPT o3/o4 not responding</div>
+      <div class="issue-fix">Reasoning models (o3, o4-mini) require API access which may not be available on all OpenAI plans. Try <code>gpt-4o</code> or <code>gpt-4o-mini</code> instead.</div>
+    </div>
+    <div class="issue-card">
+      <div class="issue-title">⚠️ Custom provider not working</div>
+      <div class="issue-fix">Ensure your endpoint is OpenAI-compatible. The URL should end without a trailing slash. For Ollama, use <code>http://localhost:11434/v1</code> with no API key required.</div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <h2>❓ Frequently Asked Questions</h2>
+  <div class="faq">
+    <div class="faq-item">
+      <div class="faq-q">Is Fluxside really free?</div>
+      <div class="faq-a">Yes, Fluxside itself is completely free. You only pay your AI provider's API costs directly. Gemini has a free tier, and Ollama is fully free for local models.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Where do I get API keys?</div>
+      <div class="faq-a">
+        • <strong>Claude:</strong> <a href="https://console.anthropic.com/settings/keys" target="_blank">console.anthropic.com</a><br>
+        • <strong>GPT:</strong> <a href="https://platform.openai.com/api-keys" target="_blank">platform.openai.com</a><br>
+        • <strong>Gemini:</strong> <a href="https://aistudio.google.com/app/apikey" target="_blank">aistudio.google.com</a> (free tier available!)<br>
+        • <strong>Ollama:</strong> Install at <a href="https://ollama.com" target="_blank">ollama.com</a> — no key needed
+      </div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Is my code and data safe?</div>
+      <div class="faq-a">Yes. Your API keys are stored locally in Chrome. All AI requests go directly from your browser to the AI provider — Fluxside has no backend server and never sees your data. See our <a href="privacy.html">Privacy Policy</a> for full details.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How do I use it with sensitive/proprietary code?</div>
+      <div class="faq-a">Use the Custom provider option to connect <a href="https://ollama.com" target="_blank">Ollama</a> for fully local AI. Your code never leaves your machine. Go to ⚙ → Custom → select the Ollama preset.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Which pages does context detection work on?</div>
+      <div class="faq-a">GitHub (PRs, Issues, Files, Commits), Stack Overflow, Jira, Linear, any documentation page (/docs/), MDN, npm, crates.io. On any other page, you can still select text and right-click to use Fluxside.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Can I use multiple AI providers at once?</div>
+      <div class="faq-a">Yes! Add API keys for all providers in ⚙ → API Keys. Then switch between Claude, GPT, Gemini, and Custom mid-conversation with one click.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How do I reload after updating?</div>
+      <div class="faq-a">Go to <code>chrome://extensions</code>, find Fluxside, and click the 🔄 refresh icon. Then close and reopen the sidebar.</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">Fluxside</div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="support.html">Support</a>
+  </div>
+</footer>
+</body>
+</html>
